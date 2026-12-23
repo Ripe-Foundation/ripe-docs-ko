@@ -226,7 +226,7 @@ sGREEN으로 스왑하고 노트북을 닫으세요. 잔액의 GREEN 가치는 �
 
 ### 연결하고 배우기
 
-* **Discord**: [커뮤니티 참여](https://discord.gg/hightop) — 도움을 받고, 전략을 공유하고, 다른 사용자와 소통하세요
+* **Discord**: [커뮤니티 참여](https://discord.gg/Y6PWmndNaC) — 도움을 받고, 전략을 공유하고, 다른 사용자와 소통하세요
 * **Twitter/X**: [@ripe_dao](https://x.com/ripe_dao) — 최신 업데이트와 공지사항
 * **Blog**: [Medium](https://medium.com/ripe-finance) — 심층 분석과 프로토콜 인사이트
 * **GitHub**: [ripe-foundation](https://github.com/Ripe-Foundation/ripe-protocol) — 오픈 소스 코드와 개발

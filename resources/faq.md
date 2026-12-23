@@ -237,7 +237,7 @@ Ripe는 우선순위에 따라 [가격 소스](../core-protocol/06-price-oracles
 ### 어디서 더 알아볼 수 있나요?
 
 * [**문서**](../): 자세한 사용 가이드
-* [**Discord**](https://discord.gg/hightop): 활발한 커뮤니티와 팀 지원
+* [**Discord**](https://discord.gg/Y6PWmndNaC): 활발한 커뮤니티와 팀 지원
 * [**Twitter**](https://x.com/ripe_dao): 프로토콜 업데이트와 공지
 * [**GitHub**](https://github.com/Ripe-Foundation/ripe-protocol): 오픈 소스 코드와 개발
 * [**홈페이지**](https://www.ripe.finance/): Ripe 홈페이지
