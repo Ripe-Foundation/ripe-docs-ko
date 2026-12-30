@@ -106,4 +106,4 @@ sGREEN을 안정화 풀에서 활용하면 세 가지 수익원을 함께 얻습
 
 _수익을 시작할 준비가 되셨나요? Ripe Protocol 인터페이스에서 GREEN을 sGREEN으로 전환하세요._
 
-_기술 구현 세부사항은_ [_SavingsGreen 기술 문서_](https://ripe-finance.gitbook.io/ripe-developers/tokens/savingsgreen)_를 참조하세요._
+_기술 구현 세부사항은_ [_SavingsGreen 기술 문서_](https://docs.ripe.finance/developers/tokens/savingsgreen)_를 참조하세요._

@@ -81,4 +81,4 @@ Ripe는 어떠한 주식 토큰도 발행하지 않습니다. 발행사마다 �
 
 ***
 
-_기술 구현 세부사항은_ [_Price Desk_](https://ripe-finance.gitbook.io/ripe-developers/pricing/pricedesk) _및_ [_Chainlink Prices_](https://ripe-finance.gitbook.io/ripe-developers/pricing/chainlinkprices) _문서를 참조하세요._
+_기술 구현 세부사항은_ [_Price Desk_](https://docs.ripe.finance/developers/pricing/pricedesk) _및_ [_Chainlink Prices_](https://docs.ripe.finance/developers/pricing/chainlinkprices) _문서를 참조하세요._

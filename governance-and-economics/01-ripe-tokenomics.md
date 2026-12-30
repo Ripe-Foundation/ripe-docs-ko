@@ -130,7 +130,7 @@ Ripe는 대부분 빌더의 자체 자금으로 부트스트랩했습니다. 프
 
 모든 컨트랙트가 공개됩니다. 전체 배정량, 일정, 청구된 수량과 남은 수량, 잠금 해제일을 모두 온체인에서 읽을 수 있습니다. 거버넌스는 컨트랙트를 동결하거나 취소할 수 있으며, 취소에는 위의 클리프 규칙이 적용됩니다.
 
-_베스팅 시스템의 기술 세부사항은_ [_Contributor 컨트랙트 문서_](https://ripe-finance.gitbook.io/ripe-developers/treasury/contributor)_를 참조하세요._
+_베스팅 시스템의 기술 세부사항은_ [_Contributor 컨트랙트 문서_](https://docs.ripe.finance/developers/treasury/contributor)_를 참조하세요._
 
 ## RIPE 가치 축적
 

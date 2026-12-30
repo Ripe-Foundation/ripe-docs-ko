@@ -44,7 +44,7 @@
 
 ## 개발자
 
-* [기술 문서](https://ripe-finance.gitbook.io/ripe-developers)
-* [배포된 컨트랙트](https://ripe-finance.gitbook.io/ripe-developers/deployments)
+* [기술 문서](https://docs.ripe.finance/developers)
+* [배포된 컨트랙트](https://docs.ripe.finance/developers/deployments)
 * [실시간 파라미터](https://params.ripe.finance)
 * [GitHub](https://github.com/Ripe-Foundation/ripe-protocol)

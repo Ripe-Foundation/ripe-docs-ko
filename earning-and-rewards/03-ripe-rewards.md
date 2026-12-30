@@ -272,4 +272,4 @@ RIPE당 $10이면 하루 $67.50
 
 ***
 
-_기술 구현 세부사항은_ [_Lootbox 기술 문서_](https://ripe-finance.gitbook.io/ripe-developers/treasury/lootbox)_를 참조하세요._
+_기술 구현 세부사항은_ [_Lootbox 기술 문서_](https://docs.ripe.finance/developers/treasury/lootbox)_를 참조하세요._

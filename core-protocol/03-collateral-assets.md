@@ -133,4 +133,4 @@ Ripe는 주식 토큰을 1:1로 보관합니다. 토큰 10개를 예치하면 �
 
 ***
 
-_기술 구현 세부사항은_ [_Teller 기술 문서_](https://ripe-finance.gitbook.io/ripe-developers/core/teller)_를 참조하세요._
+_기술 구현 세부사항은_ [_Teller 기술 문서_](https://docs.ripe.finance/developers/core/teller)_를 참조하세요._

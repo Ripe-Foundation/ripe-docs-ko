@@ -194,4 +194,4 @@ GREEN 70%에서 비율 가산분(기본 금리의 100%): +5%
 
 ***
 
-_기술 구현 세부사항은_ [_Credit Engine 기술 문서_](https://ripe-finance.gitbook.io/ripe-developers/core/creditengine)_를 참조하세요._
+_기술 구현 세부사항은_ [_Credit Engine 기술 문서_](https://docs.ripe.finance/developers/core/creditengine)_를 참조하세요._

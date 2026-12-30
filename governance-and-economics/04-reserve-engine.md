@@ -87,4 +87,4 @@ RIPE는 생성 시점부터 만기까지 선형으로 베스팅되지만, 청구
 
 ***
 
-_기술 구현 세부사항은_ [_기술 문서_](https://ripe-finance.gitbook.io/ripe-developers)_를 참조하세요._
+_기술 구현 세부사항은_ [_기술 문서_](https://docs.ripe.finance/developers)_를 참조하세요._

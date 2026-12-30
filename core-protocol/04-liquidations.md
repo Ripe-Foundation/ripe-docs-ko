@@ -302,4 +302,4 @@ $105.56의 스프레드는 풀 예치자의 수익입니다. 기본 수수료 $1
 
 ***
 
-_기술 구현 세부사항은_ [_AuctionHouse_](https://ripe-finance.gitbook.io/ripe-developers/core/auctionhouse) _및_ [_CreditRedeem_](https://ripe-finance.gitbook.io/ripe-developers/core/creditredeem) _문서를 참조하세요._
+_기술 구현 세부사항은_ [_AuctionHouse_](https://docs.ripe.finance/developers/core/auctionhouse) _및_ [_CreditRedeem_](https://docs.ripe.finance/developers/core/creditredeem) _문서를 참조하세요._

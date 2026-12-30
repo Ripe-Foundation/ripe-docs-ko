@@ -121,4 +121,4 @@ GREEN 자체는 예치할 수 없습니다. 하지만 아래의 담보 상환 �
 
 _청산을 구경만 하지 마세요. 이제 그중 자신의 몫을 보유하세요._
 
-_기술 구현 세부사항은_ [_StabilityPool 기술 문서_](https://ripe-finance.gitbook.io/ripe-developers/core/stabilitypool)_를 참조하세요._
+_기술 구현 세부사항은_ [_StabilityPool 기술 문서_](https://docs.ripe.finance/developers/core/stabilitypool)_를 참조하세요._

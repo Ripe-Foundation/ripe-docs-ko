@@ -126,11 +126,11 @@ Ripe는 거버넌스가 켠 모든 소스를 순서대로 확인합니다. 주 �
 
 _기술 구현 세부사항:_
 
-* [_Price Desk 기술 문서_](https://ripe-finance.gitbook.io/ripe-developers/pricing/pricedesk) _— 순서가 있는 가격 라우팅_
-* [_Chainlink Prices_](https://ripe-finance.gitbook.io/ripe-developers/pricing/chainlinkprices) _— Chainlink 통합_
-* [_Curve Prices_](https://ripe-finance.gitbook.io/ripe-developers/pricing/curveprices) _— AMM 기반 가격 평가 및 GREEN 모니터링_
-* [_Pyth Prices_](https://ripe-finance.gitbook.io/ripe-developers/pricing/pythprices) _— 고빈도 오라클 업데이트_
-* [_Stork Prices_](https://ripe-finance.gitbook.io/ripe-developers/pricing/storkprices) _— 탈중앙화 가격 증명_
-* [_Blue Chip Yield Prices_](https://ripe-finance.gitbook.io/ripe-developers/pricing/bluechipyieldprices) _— 수익 토큰 가치 평가_
-* [_RedStone Prices_](https://ripe-finance.gitbook.io/ripe-developers/pricing/redstone) _— Chainlink 방식의 다른 데이터 네트워크 어댑터_
-* [_Underscore Vault Prices_](https://ripe-finance.gitbook.io/ripe-developers/pricing/undyvaultprices) _— ERC-4626 볼트 지분 가격_
+* [_Price Desk 기술 문서_](https://docs.ripe.finance/developers/pricing/pricedesk) _— 순서가 있는 가격 라우팅_
+* [_Chainlink Prices_](https://docs.ripe.finance/developers/pricing/chainlinkprices) _— Chainlink 통합_
+* [_Curve Prices_](https://docs.ripe.finance/developers/pricing/curveprices) _— AMM 기반 가격 평가 및 GREEN 모니터링_
+* [_Pyth Prices_](https://docs.ripe.finance/developers/pricing/pythprices) _— 고빈도 오라클 업데이트_
+* [_Stork Prices_](https://docs.ripe.finance/developers/pricing/storkprices) _— 탈중앙화 가격 증명_
+* [_Blue Chip Yield Prices_](https://docs.ripe.finance/developers/pricing/bluechipyieldprices) _— 수익 토큰 가치 평가_
+* [_RedStone Prices_](https://docs.ripe.finance/developers/pricing/redstone) _— Chainlink 방식의 다른 데이터 네트워크 어댑터_
+* [_Underscore Vault Prices_](https://docs.ripe.finance/developers/pricing/undyvaultprices) _— ERC-4626 볼트 지분 가격_

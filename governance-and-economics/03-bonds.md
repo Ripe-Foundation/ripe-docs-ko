@@ -140,4 +140,4 @@ RIPE를 [거버넌스 볼트](02-governance.md)에 잠그면 기본 수량 위�
 
 _Ripe 앱에서 현재 에폭 상태를 확인하고 수령량을 미리 계산하세요._
 
-_기술 구현 세부사항은_ [_BondRoom 기술 문서_](https://ripe-finance.gitbook.io/ripe-developers/treasury/bondroom)_를 참조하세요._
+_기술 구현 세부사항은_ [_BondRoom 기술 문서_](https://docs.ripe.finance/developers/treasury/bondroom)_를 참조하세요._
